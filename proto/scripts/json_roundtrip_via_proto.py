@@ -5,6 +5,8 @@ import subprocess
 import lighthouse_result_pb2 as lhr_pb2
 from google.protobuf.json_format import Parse, MessageToJson
 
+import utils.transport
+import utils.session
 path = os.path.realpath(__file__)
 path_dir = os.path.dirname(path)
 

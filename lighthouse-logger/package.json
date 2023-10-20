@@ -6,7 +6,7 @@
   "main": "./index.js",
   "scripts": {
     "prepack": "yarn build-types",
-    "build-types": "npx tsc index.js --allowJs --emitDeclarationOnly --declaration"
+    "build-types": "node init && npx tsc index.js --allowJs --emitDeclarationOnly --declaration"
   },
   "dependencies": {
     "debug": "^2.6.9",

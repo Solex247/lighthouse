@@ -2,7 +2,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "start": "node server/server.js"
+    "start": "node init && node server/server.js"
   },
   "dependencies": {
     "es-main": "^1.2.0",
